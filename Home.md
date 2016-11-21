@@ -1,6 +1,6 @@
 CS Engine is for creating 2D Games.
 
-<html style="background-color:#242424">
+    <html style="background-color:#242424">
 	<head>
 		<link rel="stylesheet" type="text/css" href="css.css" />
 		&lt;?php include('load.php') ?&gt;
@@ -13,4 +13,4 @@ CS Engine is for creating 2D Games.
 			cs.init('view');
 		</script>
 	</body>
-</html>
+    </html>
