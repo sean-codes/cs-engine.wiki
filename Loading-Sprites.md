@@ -1,5 +1,3 @@
-#Loading Sprites
-
 Sprites are stored in the _sprites folder and automatically loaded by the load.php.
 
 The file name is used to define properties of the sprite
